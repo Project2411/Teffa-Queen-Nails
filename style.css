@@ -1,0 +1,110 @@
+
+        body {
+             background-color: pink;
+            font-family: arial, sans-serif;
+            text-align: center;;  
+        }
+        h1{
+            color: rgb(68, 148, 214);
+        }
+        h2 {
+            color:rgb(68, 148, 214);
+        }
+        p{
+            color:black;
+            font-size: 20px;
+        }
+        nav {
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap: 8px;
+            margin: 15px 5px;
+        }
+        nav a{
+            text-decoration: none;
+            background-color: rgb(68, 148, 214);
+            color: white;
+            padding: 8px 12px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        nav a:hover{
+            background-color: deeppink;
+        }
+        .servicio {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        .galeria img {
+            width: 200px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        form{
+            background-color: white;
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        input,
+        textarea {
+            width: 90%;
+            padding: 10px;
+        }
+
+        button:hover{
+            background-color: deeppink;
+        }
+        footer {
+            background-color: rgb(68, 148, 214);
+            color: white;
+            text-align: center;
+            padding: 2px;
+            margin-top: 30px;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+        .whatsapp {
+            display: inline-block;
+            background-color: green;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-size: 18px;
+            margin: 30px;
+        }
+        .whatsapp:hover {
+            background-color: #1ebe5d;
+        }
+        details.servicio {
+            background-color: white;
+            width: 350px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        details {
+            font-size: 22px;
+            font-weight: bold;
+            color: rgb(68, 148, 214);
+        }
+        details.servicio p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        .logo {
+            display:block;
+            width: 250px;
+            height:auto;
+            margin: 20px auto;
+        }
+        
